@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menú | MiRestaurante</title>
+  <link rel="stylesheet" th:href="@{/css/styles.css}">
+</head>
+<body>
+<header th:replace="general/fragmentos :: header"></header>
+
+<main class="container">
+  <h2>Menú</h2>
+  <div class="filters">
+    <button class="pill">Entradas</button>
+    <button class="pill">Platos fuertes</button>
+    <button class="pill">Postres</button>
+    <button class="pill">Bebidas</button>
+  </div>
+
+  <div class="grid">
+    <article class="dish">
+      <img th:src="@{/img/placeholder-1.jpg}" alt="Plato">
+      <div>
+        <h4>Taco al pastor</h4>
+        <p>Tortilla de maíz, cerdo adobado, piña.</p>
+        <div class="price-row">
+          <span class="price">₡3,500</span>
+          <button class="btn-sm">Añadir al carrito</button>
+        </div>
+      </div>
+    </article>
+    <!-- duplica estas cards hasta tener tu grilla -->
+  </div>
+</main>
+
+<footer th:replace="general/fragmentos :: footer"></footer>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<th:block th:fragment="header">
+  <nav class="nav">
+    <a th:href="@{/}" class="logo">MiRestaurante</a>
+    <ul class="menu">
+      <li><a th:href="@{/}">Inicio</a></li>
+      <li><a th:href="@{/menu}">Menú</a></li>
+      <li><a th:href="@{/reservas}">Reservas</a></li>
+      <li><a th:href="@{/galeria}">Galería</a></li>
+      <li><a th:href="@{/contacto}">Contacto</a></li>
+      <li><a th:href="@{/nosotros}">Nosotros</a></li>
+    </ul>
+    <div class="user">
+      <a th:href="@{/login}">Login</a>
+      <a class="btn-primary" th:href="@{/registro}">Registro</a>
+    </div>
+  </nav>
+</th:block>
+
+<!-- FOOTER -->
+<th:block th:fragment="footer">
+  <footer class="footer">
+    <div class="cols">
+      <div>
+        <h4>Información</h4>
+        <p>Horario: Lun-Dom 11am - 10pm</p>
+        <p>Paga: Efectivo · Tarjeta · Sinpe</p>
+      </div>
+      <div>
+        <h4>Redes</h4>
+        <p class="social">
+          <a href="#">Facebook</a> · <a href="#">Instagram</a> · <a href="#">TikTok</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+</th:block>
+
+</html>

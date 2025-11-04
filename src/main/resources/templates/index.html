@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio | Restaurante</title>
+  <link rel="stylesheet" th:href="@{/css/styles.css}">
+</head>
+<body>
+<header th:replace="general/fragmentos :: header"></header>
+
+<main class="container">
+  <div class="hero">
+    <div class="hero-text">
+      <h1>Sabores auténticos</h1>
+      <p>Reserva tu mesa u ordena en línea.</p>
+      <div class="actions">
+        <a th:href="@{/menu}" class="btn-primary">Ver menú</a>
+        <a th:href="@{/reservas}" class="btn-outline">Reservar</a>
+      </div>
+    </div>
+    <div class="hero-img"><img th:src="@{/img/hero.jpg}" alt="Plato"></div>
+  </div>
+
+  <div class="band">
+    <div class="card">
+      <h3>Menú</h3><p>Entradas, platos fuertes, postres y bebidas.</p>
+      <a th:href="@{/menu}" class="link">Explorar →</a>
+    </div>
+    <div class="card">
+      <h3>Reservas</h3><p>Asegura tu lugar en minutos.</p>
+      <a th:href="@{/reservas}" class="link">Reservar →</a>
+    </div>
+    <div class="card">
+      <h3>Galería</h3><p>Conoce el ambiente y los platillos.</p>
+      <a th:href="@{/galeria}" class="link">Ver fotos →</a>
+    </div>
+  </div>
+</main>
+
+<footer th:replace="general/fragmentos :: footer"></footer>
+</body>
+</html>

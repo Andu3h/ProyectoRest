@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iniciar sesión | MiRestaurante</title>
+  <link rel="stylesheet" th:href="@{/css/styles.css}">
+</head>
+<body>
+<header th:replace="templates.general/fragmentos :: header"></header>
+
+<main class="container">
+  <section class="form-shell">
+    <h2>Iniciar sesión</h2>
+    <form class="form">
+      <label>Correo<input type="email" required></label>
+      <label>Contraseña<input type="password" required></label>
+      <button class="btn-primary" type="submit">Entrar</button>
+      <p class="muted"><a href="#">¿Olvidaste tu contraseña?</a></p>
+    </form>
+  </section>
+</main>
+
+<footer th:replace="templates.general/fragmentos :: footer"></footer>
+</body>
+</html>

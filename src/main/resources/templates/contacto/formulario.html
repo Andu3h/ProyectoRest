@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto | MiRestaurante</title>
+  <link rel="stylesheet" th:href="@{/css/styles.css}">
+</head>
+<body>
+<header th:replace="templates.general/fragmentos :: header"></header>
+
+<main class="container">
+  <section class="grid grid-2">
+    <div>
+      <h2>Contáctenos</h2>
+      <form class="form">
+        <label>Correo<input type="email" required></label>
+        <label>Nombre<input type="text" required></label>
+        <label>Teléfono<input type="tel"></label>
+        <label>Mensaje<textarea rows="5" required></textarea></label>
+        <button class="btn-primary" type="submit">Enviar</button>
+      </form>
+    </div>
+    <div>
+      <h2>Ubicación</h2>
+      <div class="map">
+        <iframe src="https://www.google.com/maps?q=San+Jose+Costa+Rica&output=embed" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer th:replace="templates.general/fragmentos :: footer"></footer>
+</body>
+</html>
